@@ -3,6 +3,7 @@
 Estudiante del **CBTis No. 21**, construyendo proyectos de software por aprender y por competir.
 
 - 🎓 Actualmente desarrollando **NeuroLearn**, un prototipo de aprendizaje adaptativo basado en *Bayesian Knowledge Tracing (BKT)* para el **XXIX Concurso Nacional de Prototipos 2027**.
+- 🌐 Arrancando **Vitrina Digital**: páginas web para restaurantes y tiendas, con botón directo de WhatsApp y pensadas primero para el celular.
 - 💻 Aprendiendo y construyendo con **Python**, y explorando desarrollo de proyectos propios de principio a fin.
 - 🛠️ Me gusta tomar una idea, prototiparla y llevarla a algo que funcione de verdad.
 - 📫 Puedes encontrar mis proyectos en mis repositorios — algunos públicos, otros privados mientras están en desarrollo.
@@ -12,6 +13,7 @@ Estudiante del **CBTis No. 21**, construyendo proyectos de software por aprender
 | Proyecto | Descripción |
 |---|---|
 | **NeuroLearn** | Prototipo de aprendizaje adaptativo (BKT) para el Concurso Nacional de Prototipos 2027 |
+| **Vitrina Digital** | Páginas web para negocios locales, en tres planes |
 | **ping_pong** | Juego de Ping Pong hecho en Python |
 
 ---
