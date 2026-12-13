@@ -8,6 +8,15 @@ Estudiante del **CBTis No. 21**, construyendo proyectos de software por aprender
 - 🛠️ Me gusta tomar una idea, prototiparla y llevarla a algo que funcione de verdad.
 - 📫 Puedes encontrar mis proyectos en mis repositorios — algunos públicos, otros privados mientras están en desarrollo.
 
+## 🎬 Hago videos con IA en mis páginas
+
+Ciencia y curiosidades en videos cortos, en **El Rincón Latino**:
+
+- ▶️ [YouTube](https://www.youtube.com/@ELRINCONLATINO-u4t)
+- 🎵 [TikTok](https://www.tiktok.com/@elrinconlatino_oficial)
+- 📸 [Instagram](https://www.instagram.com/elrinconlatino.oficial/)
+- 👍 [Facebook](https://www.facebook.com/profile.php?id=61596322281533)
+
 ## Proyectos destacados
 
 | Proyecto | Descripción |
