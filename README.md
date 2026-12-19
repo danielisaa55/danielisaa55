@@ -23,7 +23,9 @@ Ciencia y curiosidades en videos cortos, en **El Rincón Latino**:
 |---|---|
 | **NeuroLearn** | Prototipo de aprendizaje adaptativo (BKT) para el Concurso Nacional de Prototipos 2027 |
 | **Vitrina Digital** | Páginas web para negocios locales, en tres planes |
-| **ping_pong** | Juego de Ping Pong hecho en Python |
+| **[generador-qr](https://github.com/danielisaa55/generador-qr)** | Programa de Windows para crear códigos QR (PNG, JPG, SVG, PDF) |
+| **[celular-kivy](https://github.com/danielisaa55/celular-kivy)** | Celular virtual para probar apps de Kivy sin emulador ni celular físico |
+| **[ping_pong](https://github.com/danielisaa55/ping_pong)** | Juego de Ping Pong hecho en Python |
 
 ---
 <sub>Este perfil se actualiza conforme avanzan mis proyectos.</sub>
